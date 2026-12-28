@@ -1,4 +1,4 @@
-package Kunal_Youtube.Linear_Algo;
+package Kunal_Youtube.Arrays.Linear_Algo;
 
 public class Linear_Algo {
     public static void main(String[] args) {
